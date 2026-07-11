@@ -6,41 +6,96 @@
 }
 
 body {
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-  line-height: 1.6;
-  color: #222222;
-  background-color: #ffffff;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+  line-height: 1.7;
+  color: #334155;
+  
+  /* Soft, colorful mesh gradient backgrounds */
+  background: 
+    radial-gradient(circle at 10% 20%, rgba(79, 70, 229, 0.05) 0%, transparent 40%),
+    radial-gradient(circle at 90% 80%, rgba(6, 118, 212, 0.06) 0%, transparent 40%),
+    #ffffff;
+  background-attachment: fixed;
 }
 
 .content {
-  max-width: 650px;
+  max-width: 680px;
   margin: 0 auto;
-  padding: 100px 20px 60px 20px;
+  padding: 140px 24px 80px 24px;
+  animation: fadeIn 0.8s ease-out;
 }
 
 /* Vertical Block Sections */
 .section {
-  margin-bottom: 50px;
+  margin-bottom: 60px;
 }
 
-h1 { font-size: 2.2rem; margin-bottom: 5px; }
-h2 { font-size: 1.5rem; margin-bottom: 15px; border-bottom: 1px solid #eeeeee; padding-bottom: 5px; }
-h3 { font-size: 1.1rem; margin-bottom: 5px; font-weight: 600; }
-p { margin-bottom: 10px; color: #444444; }
-a { color: #0066cc; text-decoration: none; }
-a:hover { text-decoration: underline; }
+.section h2 {
+  margin-top: 20px;
+  color: #0f172a;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  border-bottom: 2px solid rgba(79, 70, 229, 0.15); 
+  padding-bottom: 8px; 
+}
+
+h1 { 
+  font-size: 3rem; 
+  letter-spacing: -0.04em; 
+  margin-bottom: 8px; 
+  background: linear-gradient(135deg, #4f46e5 0%, #06b6d4 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  display: inline-block;
+}
+
+h3 { 
+  font-size: 1.15rem; 
+  margin-bottom: 6px; 
+  font-weight: 600; 
+  color: #0f172a; 
+}
+
+p { margin-bottom: 12px; }
+
+a { 
+  color: #4f46e5; 
+  text-decoration: none; 
+  transition: all 0.2s ease;
+}
+
+a:hover { 
+  color: #06b6d4;
+  text-shadow: 0 0 10px rgba(6, 182, 212, 0.2);
+}
 
 .subtitle {
-  font-size: 1.1rem;
-  color: #666666;
-  margin-bottom: 20px;
+  font-size: 1.15rem;
+  color: #64748b;
+  margin-bottom: 24px;
 }
 
+/* Items and Spacing */
 .item {
-  margin-bottom: 25px;
+  margin-bottom: 35px;
 }
 
-/* Minimal Highlighted Navbar */
+.item p {
+  color: #475569;
+  margin-bottom: 6px;
+}
+
+.item em {
+  font-style: normal;
+  color: #4f46e5;
+  font-weight: 600;
+  font-size: 0.9rem;
+  background-color: rgba(79, 70, 229, 0.08);
+  padding: 2px 8px;
+  border-radius: 4px;
+}
+
+/* HIGH-CONTRAST COLORED NAVBAR */
 .navbar {
   position: fixed;
   top: 0; 
@@ -48,43 +103,68 @@ a:hover { text-decoration: underline; }
   width: 100%;
   display: flex;
   justify-content: space-between;
+  align-items: center;
   padding: 15px 40px;
-  
-  /* Bold color highlight choice */
-  background-color: #0056b3; 
+  background-color: #4f46e5; /* Bold brand indigo background */
   color: #ffffff;
-  
-  /* Drop shadow so it lifts cleanly above text scrolling underneath */
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+  box-shadow: 0 2px 10px rgba(79, 70, 229, 0.25);
   font-size: 0.95rem;
   z-index: 100;
 }
 
-/* Make sure the text brand stays bright */
 .brand { 
-  font-weight: bold; 
-  font-size: 1.1rem;
+  font-weight: 800; 
+  font-size: 1.2rem;
+  letter-spacing: -0.02em;
+  color: #ffffff;
 }
 
-/* Change navigation text links to bright white for optimal contrast reading */
 .links a { 
-  margin-left: 20px; 
+  margin-left: 24px; 
   color: #ffffff; 
   font-weight: 500;
-  opacity: 0.85; /* Slightly softer white */
-  transition: opacity 0.2s;
+  opacity: 0.85;
+  transition: opacity 0.2s ease;
 }
 
-/* Brighten the link links fully when hovering your cursor over them */
 .links a:hover { 
-  text-decoration: none; 
   opacity: 1;
+  color: #ffffff;
+  text-shadow: none;
 }
 
+/* Contact Form Layout */
+.contact-section h2 {
+  color: #4f46e5;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin: 24px 0;
+}
+
+.contact-form input, 
+.contact-form textarea {
+  width: 100%;
+  padding: 12px 16px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 1rem;
+  background-color: rgba(255, 255, 255, 0.8);
+  transition: all 0.2s ease;
+}
 /* Footer layout */
 .footer {
   text-align: center;
-  padding: 40px;
+  padding: 60px;
   font-size: 0.9rem;
-  color: #888888;
+  color: #94a3b8;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
 }
