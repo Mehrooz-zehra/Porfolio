@@ -1,0 +1,90 @@
+/* Core Document Settings */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.6;
+  color: #222222;
+  background-color: #ffffff;
+}
+
+.content {
+  max-width: 650px;
+  margin: 0 auto;
+  padding: 100px 20px 60px 20px;
+}
+
+/* Vertical Block Sections */
+.section {
+  margin-bottom: 50px;
+}
+
+h1 { font-size: 2.2rem; margin-bottom: 5px; }
+h2 { font-size: 1.5rem; margin-bottom: 15px; border-bottom: 1px solid #eeeeee; padding-bottom: 5px; }
+h3 { font-size: 1.1rem; margin-bottom: 5px; font-weight: 600; }
+p { margin-bottom: 10px; color: #444444; }
+a { color: #0066cc; text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+.subtitle {
+  font-size: 1.1rem;
+  color: #666666;
+  margin-bottom: 20px;
+}
+
+.item {
+  margin-bottom: 25px;
+}
+
+/* Minimal Highlighted Navbar */
+.navbar {
+  position: fixed;
+  top: 0; 
+  left: 0; 
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 40px;
+  
+  /* Bold color highlight choice */
+  background-color: #0056b3; 
+  color: #ffffff;
+  
+  /* Drop shadow so it lifts cleanly above text scrolling underneath */
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+  font-size: 0.95rem;
+  z-index: 100;
+}
+
+/* Make sure the text brand stays bright */
+.brand { 
+  font-weight: bold; 
+  font-size: 1.1rem;
+}
+
+/* Change navigation text links to bright white for optimal contrast reading */
+.links a { 
+  margin-left: 20px; 
+  color: #ffffff; 
+  font-weight: 500;
+  opacity: 0.85; /* Slightly softer white */
+  transition: opacity 0.2s;
+}
+
+/* Brighten the link links fully when hovering your cursor over them */
+.links a:hover { 
+  text-decoration: none; 
+  opacity: 1;
+}
+
+/* Footer layout */
+.footer {
+  text-align: center;
+  padding: 40px;
+  font-size: 0.9rem;
+  color: #888888;
+}
